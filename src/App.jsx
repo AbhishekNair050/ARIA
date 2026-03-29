@@ -408,9 +408,9 @@ export default function App() {
               System Online
             </span>
             <span className="text-slate-300 dark:text-slate-600">|</span>
-            <span>ARIA v2.0</span>
+            <span>ARIA</span>
           </div>
-          <span className="text-indigo-500 dark:text-indigo-400 font-semibold">© 2024 ARIA Intelligence</span>
+          <span className="text-indigo-500 dark:text-indigo-400 font-semibold">© 2026 ARIA Intelligence</span>
         </footer>
       </div>
 

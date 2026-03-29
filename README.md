@@ -1,5 +1,7 @@
 # ARIA - AI Revenue Intelligence Agent
 
+**Live Demo**: [https://aria-mauve.vercel.app/](https://aria-mauve.vercel.app/)
+
 ARIA is an AI-powered sales intelligence platform that helps revenue teams identify at-risk deals, generate personalized outreach sequences, and surface actionable insights from CRM data in real-time.
 
 ## What it does
@@ -103,4 +105,5 @@ MIT
 
 ---
 
-Built for ET GenAI Hackathon 2026 by Abhishek Nair and Priyanshi Furiya.
+**Team AP_Warriors** | ET GenAI Hackathon 2026  
+Abhishek Nair and Priyanshi Furiya
